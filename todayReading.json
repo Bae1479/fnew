@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16T07:14:49.159Z",
+  "date": "2026-12-16T22:27:25.007Z",
   "category": "Society",
   "categoryLabel": "Society | TOEFL",
   "headline": "Why Trust in Institutions Is Hard to Rebuild",
@@ -55,52 +55,52 @@
     {
       "q": "Why is trust hard to rebuild?",
       "options": [
-        "Communication disappears",
         "Trust never changes",
         "People interpret actions with suspicion",
-        "Institutions stop working"
+        "Institutions stop working",
+        "Communication disappears"
       ],
-      "answer": 2
+      "answer": 1
     },
     {
       "q": "What weakens trust?",
       "options": [
         "Clear rules",
+        "Transparency",
         "Consistency",
-        "Unclear communication",
-        "Transparency"
+        "Unclear communication"
       ],
-      "answer": 2
+      "answer": 3
     },
     {
       "q": "Why is trust important?",
       "options": [
+        "It removes decisions",
         "It supports cooperation",
         "It increases conflict",
-        "It removes decisions",
         "It stops systems"
       ],
-      "answer": 0
+      "answer": 1
     },
     {
       "q": "Main idea?",
       "options": [
+        "Trust is unnecessary",
         "Trust is fixed",
         "Trust cannot change",
-        "Trust is fragile and essential",
-        "Trust is unnecessary"
+        "Trust is fragile and essential"
       ],
-      "answer": 2
+      "answer": 3
     },
     {
       "q": "Tone?",
       "options": [
+        "Funny",
         "Analytical",
         "Emotional",
-        "Funny",
         "Story"
       ],
-      "answer": 0
+      "answer": 1
     }
   ]
 }
