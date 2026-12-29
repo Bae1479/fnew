@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29T00:01:13.754Z",
+  "date": "2026-12-29T21:40:26.252Z",
   "category": "Science & Technology",
   "categoryLabel": "Science & Technology | TOEFL",
   "headline": "Why AI Feels Smart Even When It Is Wrong",
@@ -55,9 +55,9 @@
     {
       "q": "Why does AI seem intelligent?",
       "options": [
-        "It avoids patterns",
-        "It produces fluent language",
         "It understands everything",
+        "It produces fluent language",
+        "It avoids patterns",
         "It never makes mistakes"
       ],
       "answer": 1
@@ -65,40 +65,40 @@
     {
       "q": "What is a limitation?",
       "options": [
-        "It stops responding",
-        "It can sound correct while being wrong",
+        "It avoids language",
         "It deletes data",
-        "It avoids language"
+        "It can sound correct while being wrong",
+        "It stops responding"
       ],
-      "answer": 1
+      "answer": 2
     },
     {
       "q": "What skill is needed?",
       "options": [
-        "Repetition",
         "Critical thinking",
-        "Memory",
-        "Speed"
+        "Speed",
+        "Repetition",
+        "Memory"
       ],
-      "answer": 1
+      "answer": 0
     },
     {
       "q": "Main idea?",
       "options": [
         "AI is perfect",
-        "AI sounds smart but requires evaluation",
+        "AI avoids mistakes",
         "AI replaces humans",
-        "AI avoids mistakes"
+        "AI sounds smart but requires evaluation"
       ],
-      "answer": 1
+      "answer": 3
     },
     {
       "q": "Tone?",
       "options": [
         "Analytical",
-        "Funny",
+        "Narrative",
         "Emotional",
-        "Narrative"
+        "Funny"
       ],
       "answer": 0
     }
